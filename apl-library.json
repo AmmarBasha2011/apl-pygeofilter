@@ -1,0 +1,20 @@
+{
+  "name": "pygeofilter",
+  "package": "pygeofilter",
+  "version": "1.0.0",
+  "title": "مكتبة pygeofilter — مكتبة pygeofilter للغة APL للغة APL",
+  "description": "مكتبة pygeofilter للغة APL. كلمات عربية للغة APL تلف حزمة pygeofilter.",
+  "entry": "pygeofilter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygeofilter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygeofilter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygeofilter"
+}
