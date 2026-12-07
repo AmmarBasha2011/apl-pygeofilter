@@ -2,7 +2,7 @@
   "name": "pygeofilter",
   "package": "pygeofilter",
   "version": "1.0.0",
-  "title": "مكتبة pygeofilter — مكتبة pygeofilter للغة APL للغة APL",
+  "title": "مكتبة pygeofilter للغة APL",
   "description": "مكتبة pygeofilter للغة APL. كلمات عربية للغة APL تلف حزمة pygeofilter.",
   "entry": "pygeofilter_funcs.py",
   "license": "PSF-2.0",
